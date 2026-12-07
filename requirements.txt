@@ -1,0 +1,11 @@
+# The versions the report's figures were drawn with; with these, the notebooks' PNGs are pixel-identical to the
+# report's.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+matplotlib==3.10.8
+
+# Running the notebooks and building the book.
+ipykernel>=6
+nbconvert>=7
+jupyter-book>=2,<3

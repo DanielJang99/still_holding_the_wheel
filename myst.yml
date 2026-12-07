@@ -1,0 +1,29 @@
+# Jupyter Book 2 configuration. Build the site with:  jupyter book build --html --execute
+version: 1
+project:
+  title: "Still Holding the Wheel? Figures and data"
+  description: >-
+    Data and notebooks that reproduce the figures of "Still Holding the Wheel? Reproducing Latency-Based Inference of
+    CDN Replica Selection over IPv4 and IPv6".
+  authors:
+    - name: Daniel Jang
+      affiliations:
+        - Northwestern University
+  keywords: [CDN, replica selection, anycast, DNS, IPv6, RIPE Atlas, reproduction]
+  exclude:
+    - README.md
+    - _build/**
+  toc:
+    - file: book/index.md
+    - title: Figures
+      children:
+        - file: book/fig1-first-party.ipynb
+        - file: book/fig2-cdfs.ipynb
+        - file: book/fig3-fastly-ipv6.ipynb
+        - file: book/fig4-fastly-patterns.ipynb
+        - file: book/fig5-borders.ipynb
+    - file: data/README.md
+site:
+  template: book-theme
+  options:
+    logo_text: Still Holding the Wheel?
