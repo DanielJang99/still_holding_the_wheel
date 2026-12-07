@@ -26,7 +26,6 @@ data/                         the measurement tables the figures are drawn from 
 figures/                      the figures as the notebooks write them (PDF for the report, PNG)
 myst.yml                      book configuration
 requirements.txt              pinned Python packages
-.github/workflows/book.yml    runs the notebooks and publishes the book with GitHub Pages
 ```
 
 Each notebook loads the tables its figure needs, shows the intermediate results, draws the figure, and ends with a
